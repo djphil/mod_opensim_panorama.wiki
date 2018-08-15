@@ -12,7 +12,7 @@ Welcome to the OpenSim Panorama wiki!
 
 <h2>Requierment</h2>
 Mysql, Php5, Apache<br />
-Joomla 3.x or higher
+Joomla 3.5.x or higher
 
 <h2>Download</h2>
 <a class="btn btn-default btn-success btn-xs" href="https://github.com/djphil/mod_opensim_panorama">

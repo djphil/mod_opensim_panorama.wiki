@@ -22,7 +22,7 @@ Joomla 3.5.x or higher
 Like all joomla modules
 
 <h2>Usage</h2>
-Equirectangular panoramic image with ration 2:1 (eg: 4096x2048).
+Equirectangular panoramic image with ratio 2:1 (eg: 4096x2048).
 
 <h2>License</h2>
 GNU/GPL General Public License v3.0
